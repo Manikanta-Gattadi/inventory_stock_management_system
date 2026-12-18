@@ -1,0 +1,1 @@
+# inventory_stock_management_system
